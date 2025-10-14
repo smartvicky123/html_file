@@ -1,15 +1,53 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 
 }
-html,body{
+
+html,
+body {
     height: 100%;
     width: 100%;
 }
-.box{
-    height:10%;
-    width:10%;
+
+.p {
+    height: 400px;
+    width: 400px;
+    margin: auto;
     background-color: red;
+    position: relative;
+}
+
+.c {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+
+}
+
+.c1 {
+    background: green;
+    top: 0px;
+    left: 0px;
+}
+
+.c2 {
+    background: pink;
+    top: 0px;
+    right: 0px;
+}
+
+.c3 {
+    background: orange;
+    bottom: 0px;
+    left: 0px;
+
+
+}
+
+.c4 {
+    background: blue;
+    bottom: 0px;
+    right: 0px;
 }
